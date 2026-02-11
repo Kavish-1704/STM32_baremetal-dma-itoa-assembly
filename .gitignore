@@ -1,0 +1,24 @@
+# 1. Ignore Build Folders (Where the compiler puts the output)
+Debug/
+Release/
+build/
+bin/
+
+# 2. Ignore Compiled Object Files (Generated from dma.s, itoa.s)
+*.o
+*.obj
+*.d
+
+# 3. Ignore Executables and Map files
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.launch
+
+# 4. Ignore IDE/System temporary files
+.settings/
+.vscode/
+*.swp
+.DS_Store
